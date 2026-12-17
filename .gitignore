@@ -1,1 +1,4 @@
 .vercel
+gsc-tool/credentials.json
+gsc-tool/token.json
+gsc-tool/node_modules/
